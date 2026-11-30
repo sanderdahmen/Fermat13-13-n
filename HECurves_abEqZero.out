@@ -1,0 +1,40 @@
+Magma V2.30-1     Mon Nov 23 2026 16:48:06 on Sanders-MacBook-Pro-2 [Seed = 2984164042]
+Type <Ctrl>-D to quit.
+
+Loading file "HECurves_abEqZero.m"
+p = 5
+#C_p(K) >= 5
+Computing 2-Selmer group S_2 of Jacobian J of C_p
+
+WARNING
+Class group unconditional proof is expensive.
+Hint: to obtain class group proven under GRH, input
+> SetClassGroupBounds("GRH");
+before starting the current calculation.
+
+Time: 189.270
+#S_2 = 4
+#J[2] = 1
+Jacobian has 2 points of order (0 meaning infinite order):
+0
+0
+--------------------------------------
+p = 7
+#C_p(K) >= 3
+Computing 2-Selmer group S_2 of Jacobian J of C_p, assuming GRH
+Time: 5.880
+#S_2 = 2
+#J[2] = 1
+Jacobian has point of order (0 meaning infinite order):
+0
+--------------------------------------
+p = 11
+#C_p(K) >= 3
+Computing 2-Selmer group S_2 of Jacobian J of C_p, assuming GRH
+Time: 60.680
+#S_2 = 8
+#J[2] = 1
+Jacobian has point of order (0 meaning infinite order):
+0
+
+Total time: 315.130 seconds, Total memory usage: 209.00MB

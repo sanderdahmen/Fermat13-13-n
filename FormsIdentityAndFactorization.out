@@ -1,0 +1,13 @@
+Magma V2.30-1     Mon Nov 23 2026 15:31:06 on Sanders-MacBook-Pro-2 [Seed = 2098354200]
+Type <Ctrl>-D to quit.
+
+Loading file "FormsIdentityAndFactorization.m"
+(1+d)*H^2 = F+d*G^4 holds:
+true
+Factorization of F-(X1/X0)^p/(Y1/Y0)^2*H^2:
+[
+    <X^2 + 1/155*(-13*r^2 + 65*r - 28)*X*Y + Y^2, 1>,
+    <X^2 + 1/775*(-273*r^2 + 13*r + 1381)*X*Y + Y^2, 1>
+]
+
+Total time: 0.030 seconds, Total memory usage: 32.09MB

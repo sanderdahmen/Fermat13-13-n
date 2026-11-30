@@ -1,0 +1,27 @@
+Magma V2.30-1     Mon Nov 23 2026 17:12:37 on Sanders-MacBook-Pro-2 [Seed = 1563579371]
+Type <Ctrl>-D to quit.
+
+Loading file "HECurves_cEqZero.m"
+--------------------------------------
+p = 5
+#D_p(K) >= 1
+Computing 2-Selmer group S_2 of Jacobian J of D_p, assuming GRH
+Time: 4.340
+#S_2 = 1
+#J[2] = 1
+--------------------------------------
+p = 7
+#D_p(K) >= 1
+Computing 2-Selmer group S_2 of Jacobian J of D_p, assuming GRH
+Time: 17.190
+#S_2 = 1
+#J[2] = 1
+--------------------------------------
+p = 11
+#D_p(K) >= 1
+Computing 2-Selmer group S_2 of Jacobian J of D_p, assuming GRH
+Time: 135.730
+#S_2 = 2
+#J[2] = 1
+
+Total time: 157.409 seconds, Total memory usage: 426.50MB

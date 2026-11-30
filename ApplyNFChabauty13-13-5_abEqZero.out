@@ -1,0 +1,436 @@
+Magma V2.30-1     Mon Nov 23 2026 16:28:40 on Sanders-MacBook-Pro-2 [Seed = 3752914746]
+Type <Ctrl>-D to quit.
+
+Loading file "ApplyNFChabauty13-13-5_abEqZero.m"
+Loading "JSearch.m"
+it appears that the Torsion subgroup is isomorphic to 
+Abelian Group of order 1
+computing the 2-Selmer group
+might take a very long time
+
+WARNING
+Class group unconditional proof is expensive.
+Hint: to obtain class group proven under GRH, input
+> SetClassGroupBounds("GRH");
+before starting the current calculation.
+
+2-Selmer rank is 2
+two torsion subgroup is 
+Abelian Group of order 1
+Hence rank is at most 2
+searching for enough torsion points and for 2 independent points on J
+this could take forever!
+found 2 independent points on J and enough torsion
+basis for torsion is []
+torsion subgroup isomorphic to 
+Abelian Group of order 1
+basis for a free subgroup of finite index is [ (x - 4*r^2 + 4*r - 4, -1040*r^2 +
+    1664*r - 416, 1), (x - 4*r + 4, 176*r^2 - 288*r + 96, 1) ]
+it appears that a complete list of rational points on C is [ (1 : 0 : 0), (4*r -
+    4 : -176*r^2 + 288*r - 96 : 1), (4*r^2 - 4*r + 4 : 1040*r^2 - 1664*r + 416 :
+1), (4*r - 4 : 176*r^2 - 288*r + 96 : 1), (4*r^2 - 4*r + 4 : -1040*r^2 + 1664*r 
+    - 416 : 1) ]
+want to prove this using Chabauty and the Mordell--Weil sieve
+working with a subgroup A of the Mordell--Weil group isomorphic to  
+Abelian Group isomorphic to Z + Z
+Defined on 2 generators (free)
+the basis for this subgroup is [ (x - 4*r^2 + 4*r - 4, -1040*r^2 + 1664*r - 416,
+1), (x - 4*r + 4, 176*r^2 - 288*r + 96, 1) ]
+using (4*r - 4 : -176*r^2 + 288*r - 96 : 1) as base point for Abel-Jacobi map
+the image of the known rational points on C in A is [
+    A.2,
+    0,
+    -A.1 + A.2,
+    2*A.2,
+    A.1 + A.2
+]
+applying the Mordell--Weil sieve
+verified saturation at 2
+verified saturation at 3
+verified saturation at 5
+verified saturation at 7
+verified saturation at 11
+verified saturation at 13
+verified saturation at 17
+verified saturation at 19
+verified saturation at 23
+verified saturation at 29
+verified saturation at 31
+verified saturation at 37
+verified saturation at 41
+verified saturation at 43
+verified saturation at 47
+verified saturation at 53
+verified saturation at 59
+verified saturation at 61
+verified saturation at 67
+verified saturation at 71
+verified saturation at 73
+getting sieving information
+27 730 28
+31 671 21
+31 891 5
+47 2210 48
+47 2210 48
+47 2210 48
+73 5330 74
+73 5330 74
+73 5330 74
+79 6400 24
+79 6400 48
+79 6400 22
+83 6890 84
+83 6890 84
+83 6890 84
+109 12100 110
+109 12100 58
+109 12100 110
+151 27621 11
+157 24650 158
+157 24650 77
+157 24650 158
+229 52900 123
+229 52900 230
+229 52900 230
+239 57600 6
+239 57600 240
+239 57600 70
+281 68231 241
+281 68231 241
+307 94250 308
+307 94250 308
+307 94250 153
+359 129600 360
+359 129600 16
+359 129600 34
+389 152100 189
+389 152100 101
+389 152100 210
+499 250000 123
+499 250000 252
+499 250000 500
+599 360000 600
+599 360000 600
+599 360000 600
+619 384400 308
+619 384400 34
+619 384400 37
+811 660176 228
+859 739600 860
+859 739600 231
+859 739600 452
+911 902000 50
+1019 1040400 98
+1019 1040400 304
+1019 1040400 190
+1039 1081600 96
+1039 1081600 62
+1039 1081600 96
+sorting sieving information
+Mordell--Weil sieve
+used 59 places for the Mordell--Weil sieve
+after the Mordell--Weil sieve #W= 6117
+and L= 
+Abelian Group isomorphic to Z + Z
+Defined on 2 generators in supergroup A:
+    L.1 = 2046849453426906414000*A.1 + 290838699609659520462000*A.2
+    L.2 = 828601874191819478322000*A.2 (free)
+the index of L in A is 1696023293298035971023039859491795757308000000
+using prime p= 3 for Chabauty
+there are 1 places above 3
+the structures of J(k_v) above these places are
+Abelian Group isomorphic to Z/730
+Defined on 1 generator
+Relations:
+    730*B.1 = 0
+the integrals of the basis with place P are [*
+    [ (-5051026418964190587926*$.1^2 - 2959486539144919172825*$.1 + 
+        26750643733638123547756)*3 + O(3^49), (-114819960120563433739101*$.1^2 +
+        99344228831974691718395*$.1 + 920780045881982703055)*3 + O(3^50) ],
+    [ (-36728456250754315171104*$.1^2 - 32033372546026217004919*$.1 + 
+        17272225332118499784861)*3 + O(3^49), (-110398799416359525810318*$.1^2 -
+        7858856321060554946101*$.1 - 114350650568966144084505)*3 + O(3^50) ]
+*]
+the integration matrix is 
+[4*3 + O(3^4) -8*3^2 + O(3^5)]
+[4*3 + O(3^4) 11*3 + O(3^4)]
+[-8*3 + O(3^4) -2*3^2 + O(3^5)]
+[-8*3 + O(3^4) -11*3^2 + O(3^5)]
+[-13*3 + O(3^4) -4*3 + O(3^4)]
+[13*3^2 + O(3^5) -10*3^3 + O(3^6)]
+the matrix E is 
+[1 + O(3^3) 0 0 0 0 0]
+[-1 + O(3^3) 1 + O(3^3) 0 0 0 0]
+[2 + O(3^3) 13*3^3 + O(3^6) 1 + O(3^3) 0 0 0]
+[2 + O(3^3) 2*3^4 + O(3^7) 0 1 + O(3^3) 0 0]
+[-7 + O(3^3) -10 + O(3^3) 0 0 1 + O(3^3) 0]
+[-4*3 + O(3^4) -2*3^2 + O(3^5) 0 0 0 1 + O(3^3)]
+point (1 : 0 : 0)
+the leading terms matrix is 
+[O(3^5) O(3^5) O(3^5)]
+[O(3^5) O(3^5) O(3^5)]
+[O(3^5) O(3^5) O(3^5)]
+[-2 + O(3^3) O(3^5) O(3^5)]
+[O(3^5) -2 + O(3^3) O(3^5)]
+[O(3^5) O(3^5) -2 + O(3^3)]
+E*Npt= 
+[O(3^5) O(3^5) O(3^5)]
+[O(3^5) O(3^5) O(3^5)]
+[O(3^5) O(3^5) O(3^5)]
+[-2 + O(3^3) O(3^5) O(3^5)]
+[O(3^5) -2 + O(3^3) O(3^5)]
+[O(3^5) O(3^5) -2 + O(3^3)]
+redSubMat= 
+[0 0 0]
+[1 0 0]
+[0 1 0]
+[0 0 1]
+point (4*r - 4 : -176*r^2 + 288*r - 96 : 1)
+the leading terms matrix is 
+[-13*3 + O(3^4) -2 + O(3^3) 4 + O(3^3)]
+[-2 + O(3^3) 11 + O(3^3) -7*3 + O(3^4)]
+[2 + O(3^3) -4 + O(3^3) -4*3 + O(3^4)]
+[1 + O(3^3) -5*3 + O(3^4) 11 + O(3^3)]
+[4 + O(3^3) -2 + O(3^3) 7 + O(3^3)]
+[5*3 + O(3^4) -11 + O(3^3) -11*3^2 + O(3^5)]
+E*Npt= 
+[-13*3 + O(3^4) -2 + O(3^3) 4 + O(3^3)]
+[10 + O(3^3) 13 + O(3^3) 2 + O(3^3)]
+[5 + O(3^3) -8 + O(3^3) -4 + O(3^3)]
+[4 + O(3^3) 8 + O(3^3) -8 + O(3^3)]
+[-1*3^4 + O(3^5) 10 + O(3^3) 4*3^3 + O(3^5)]
+[11*3 + O(3^4) 4 + O(3^3) -4*3 + O(3^4)]
+redSubMat= 
+[2 1 2]
+[1 2 1]
+[0 1 0]
+[0 1 0]
+point (4*r^2 - 4*r + 4 : 1040*r^2 - 1664*r + 416 : 1)
+the leading terms matrix is 
+[-11 + O(3^3) -2*3^3 + O(3^5) 1 + O(3^3)]
+[-1 + O(3^3) -11 + O(3^3) 2 + O(3^3)]
+[2*3^3 + O(3^5) -1 + O(3^3) -10 + O(3^3)]
+[5 + O(3^3) -7*3 + O(3^4) -8*3 + O(3^4)]
+[-13*3^2 + O(3^5) -10 + O(3^3) 4*3 + O(3^4)]
+[7*3 + O(3^4) 8*3 + O(3^4) -7 + O(3^3)]
+E*Npt= 
+[-11 + O(3^3) -2*3^3 + O(3^5) 1 + O(3^3)]
+[10 + O(3^3) -11 + O(3^3) 1 + O(3^3)]
+[5 + O(3^3) -1 + O(3^3) -8 + O(3^3)]
+[10 + O(3^3) 11*3 + O(3^4) 5 + O(3^3)]
+[8*3 + O(3^4) -8 + O(3^3) -5*3 + O(3^4)]
+[3^2 + O(3^5) -7*3 + O(3^4) -1 + O(3^3)]
+redSubMat= 
+[2 2 1]
+[1 0 2]
+[0 1 0]
+[0 0 2]
+point (4*r - 4 : 176*r^2 - 288*r + 96 : 1)
+the leading terms matrix is 
+[13*3 + O(3^4) 2 + O(3^3) -4 + O(3^3)]
+[2 + O(3^3) -11 + O(3^3) 7*3 + O(3^4)]
+[-2 + O(3^3) 4 + O(3^3) 4*3 + O(3^4)]
+[-1 + O(3^3) 5*3 + O(3^4) -11 + O(3^3)]
+[-4 + O(3^3) 2 + O(3^3) -7 + O(3^3)]
+[-5*3 + O(3^4) 11 + O(3^3) 11*3^2 + O(3^5)]
+E*Npt= 
+[13*3 + O(3^4) 2 + O(3^3) -4 + O(3^3)]
+[-10 + O(3^3) -13 + O(3^3) -2 + O(3^3)]
+[-5 + O(3^3) 8 + O(3^3) 4 + O(3^3)]
+[-4 + O(3^3) -8 + O(3^3) 8 + O(3^3)]
+[3^4 + O(3^5) -10 + O(3^3) -4*3^3 + O(3^5)]
+[-11*3 + O(3^4) -4 + O(3^3) 4*3 + O(3^4)]
+redSubMat= 
+[1 2 1]
+[2 1 2]
+[0 2 0]
+[0 2 0]
+point (4*r^2 - 4*r + 4 : -1040*r^2 + 1664*r - 416 : 1)
+the leading terms matrix is 
+[11 + O(3^3) 2*3^3 + O(3^5) -1 + O(3^3)]
+[1 + O(3^3) 11 + O(3^3) -2 + O(3^3)]
+[-2*3^3 + O(3^5) 1 + O(3^3) 10 + O(3^3)]
+[-5 + O(3^3) 7*3 + O(3^4) 8*3 + O(3^4)]
+[13*3^2 + O(3^5) 10 + O(3^3) -4*3 + O(3^4)]
+[-7*3 + O(3^4) -8*3 + O(3^4) 7 + O(3^3)]
+E*Npt= 
+[11 + O(3^3) 2*3^3 + O(3^5) -1 + O(3^3)]
+[-10 + O(3^3) 11 + O(3^3) -1 + O(3^3)]
+[-5 + O(3^3) 1 + O(3^3) 8 + O(3^3)]
+[-10 + O(3^3) -11*3 + O(3^4) -5 + O(3^3)]
+[-8*3 + O(3^4) 8 + O(3^3) 5*3 + O(3^4)]
+[-1*3^2 + O(3^5) 7*3 + O(3^4) 1 + O(3^3)]
+redSubMat= 
+[1 1 2]
+[2 0 1]
+[0 2 0]
+[0 0 1]
+having applied Chabauty to the points [ (1 : 0 : 0), (4*r - 4 : -176*r^2 + 288*r
+    - 96 : 1), (4*r^2 - 4*r + 4 : 1040*r^2 - 1664*r + 416 : 1), (4*r - 4 : 
+    176*r^2 - 288*r + 96 : 1), (4*r^2 - 4*r + 4 : -1040*r^2 + 1664*r - 416 : 1) 
+]
+Chabauty is respectively successful at [ true, false, true, false, true ]
+after applying Chabauty with prime 3
+W has 4752 elements
+using prime p= 47 for Chabauty
+there are 3 places above 47
+the structures of J(k_v) above these places are
+Abelian Group isomorphic to Z/2210
+Defined on 1 generator
+Relations:
+    2210*$.1 = 0
+Abelian Group isomorphic to Z/2210
+Defined on 1 generator
+Relations:
+    2210*$.1 = 0
+Abelian Group isomorphic to Z/2210
+Defined on 1 generator
+Relations:
+    2210*B.1 = 0
+the integrals of the basis with place P are [*
+    [ -142789270955484813183774245224808*47 + O(47^22), 
+        45901692483854966885554773208000215*47 + O(47^22) ],
+    [ 3495294821658656791527471397977844583017400739308596956009322557320845806\
+        74325*47 + O(47^48), -1253236143262556775920864565935359498158343529295\
+        934014204347796240780947009492*47 + O(47^48) ]
+*]
+the integrals of the basis with place P are [*
+    [ 2132450*47^2 + O(47^6), 107325719*47 + O(47^6) ],
+    [ 31796305857568231673136342120103340*47 + O(47^22), 
+        -2543752880723421059623837246016608*47 + O(47^22) ]
+*]
+the integrals of the basis with place P are [*
+    [ -99264478633428062921998716525375707530*47 + O(47^24), 
+        24949633667459402404564766703348973127*47 + O(47^24) ],
+    [ 7372606140214776433506481513935009878431783713609874684199994906801640836\
+        26050*47 + O(47^48), -1804875569576347444515657752458674922504266450882\
+        363567807852497723092526504830*47 + O(47^48) ]
+*]
+the integration matrix is 
+[18678*47 + O(47^4) -51011*47 + O(47^4)]
+[-4783*47 + O(47^4) 29473*47 + O(47^4)]
+[-47833*47^2 + O(47^5) -49097*47 + O(47^4)]
+[-27263*47 + O(47^4) -15763*47 + O(47^4)]
+[-16060*47 + O(47^4) -50515*47 + O(47^4)]
+[37013*47 + O(47^4) -10654*47 + O(47^4)]
+the matrix E is 
+[1 + O(47^3) 0 0 0 0 0]
+[-13168 + O(47^3) 1 + O(47^3) 0 0 0 0]
+[48018 + O(47^3) 39200 + O(47^3) 1 + O(47^3) 0 0 0]
+[45427 + O(47^3) 35190 + O(47^3) 0 1 + O(47^3) 0 0]
+[-8537 + O(47^3) -8183 + O(47^3) 0 0 1 + O(47^3) 0]
+[-8937 + O(47^3) 11213 + O(47^3) 0 0 0 1 + O(47^3)]
+point (1 : 0 : 0)
+the leading terms matrix is 
+[O(47^5) 0 0]
+[-2 + O(47^3) 0 0]
+[0 O(47^5) 0]
+[0 -2 + O(47^3) 0]
+[0 0 O(47^5)]
+[0 0 -2 + O(47^3)]
+E*Npt= 
+[O(47^5) 0 0]
+[-2 + O(47^3) 0 0]
+[25423 + O(47^3) O(47^5) 0]
+[33443 + O(47^3) -2 + O(47^3) 0]
+[16366 + O(47^3) 0 O(47^5)]
+[-22426 + O(47^3) 0 -2 + O(47^3)]
+redSubMat= 
+[43  0  0]
+[26 45  0]
+[10  0  0]
+[40  0 45]
+point (4*r - 4 : -176*r^2 + 288*r - 96 : 1)
+the leading terms matrix is 
+[20067 + O(47^3) 0 0]
+[16577 + O(47^3) 0 0]
+[0 43931 + O(47^3) 0]
+[0 32377 + O(47^3) 0]
+[0 0 12458 + O(47^3)]
+[0 0 19287 + O(47^3)]
+E*Npt= 
+[20067 + O(47^3) 0 0]
+[3856 + O(47^3) 0 0]
+[-13814 + O(47^3) 43931 + O(47^3) 0]
+[-19138 + O(47^3) 32377 + O(47^3) 0]
+[43041 + O(47^3) 0 12458 + O(47^3)]
+[-1727 + O(47^3) 0 19287 + O(47^3)]
+redSubMat= 
+[ 4 33  0]
+[38 41  0]
+[36  0  3]
+[12  0 17]
+point (4*r^2 - 4*r + 4 : 1040*r^2 - 1664*r + 416 : 1)
+the leading terms matrix is 
+[22648 + O(47^3) 0 0]
+[-17177 + O(47^3) 0 0]
+[0 -9321 + O(47^3) 0]
+[0 6469 + O(47^3) 0]
+[0 0 16023 + O(47^3)]
+[0 0 5517 + O(47^3)]
+E*Npt= 
+[22648 + O(47^3) 0 0]
+[37438 + O(47^3) 0 0]
+[23317 + O(47^3) -9321 + O(47^3) 0]
+[47465 + O(47^3) 6469 + O(47^3) 0]
+[-44501 + O(47^3) 0 16023 + O(47^3)]
+[35638 + O(47^3) 0 5517 + O(47^3)]
+redSubMat= 
+[ 5 32  0]
+[42 30  0]
+[ 8  0 43]
+[12  0 18]
+point (4*r - 4 : 176*r^2 - 288*r + 96 : 1)
+the leading terms matrix is 
+[-20067 + O(47^3) 0 0]
+[-16577 + O(47^3) 0 0]
+[0 -43931 + O(47^3) 0]
+[0 -32377 + O(47^3) 0]
+[0 0 -12458 + O(47^3)]
+[0 0 -19287 + O(47^3)]
+E*Npt= 
+[-20067 + O(47^3) 0 0]
+[-3856 + O(47^3) 0 0]
+[13814 + O(47^3) -43931 + O(47^3) 0]
+[19138 + O(47^3) -32377 + O(47^3) 0]
+[-43041 + O(47^3) 0 -12458 + O(47^3)]
+[1727 + O(47^3) 0 -19287 + O(47^3)]
+redSubMat= 
+[43 14  0]
+[ 9  6  0]
+[11  0 44]
+[35  0 30]
+point (4*r^2 - 4*r + 4 : -1040*r^2 + 1664*r - 416 : 1)
+the leading terms matrix is 
+[-22648 + O(47^3) 0 0]
+[17177 + O(47^3) 0 0]
+[0 9321 + O(47^3) 0]
+[0 -6469 + O(47^3) 0]
+[0 0 -16023 + O(47^3)]
+[0 0 -5517 + O(47^3)]
+E*Npt= 
+[-22648 + O(47^3) 0 0]
+[-37438 + O(47^3) 0 0]
+[-23317 + O(47^3) 9321 + O(47^3) 0]
+[-47465 + O(47^3) -6469 + O(47^3) 0]
+[44501 + O(47^3) 0 -16023 + O(47^3)]
+[-35638 + O(47^3) 0 -5517 + O(47^3)]
+redSubMat= 
+[42 15  0]
+[ 5 17  0]
+[39  0  4]
+[35  0 29]
+having applied Chabauty to the points [ (1 : 0 : 0), (4*r - 4 : -176*r^2 + 288*r
+    - 96 : 1), (4*r^2 - 4*r + 4 : 1040*r^2 - 1664*r + 416 : 1), (4*r - 4 : 
+    176*r^2 - 288*r + 96 : 1), (4*r^2 - 4*r + 4 : -1040*r^2 + 1664*r - 416 : 1) 
+]
+Chabauty is respectively successful at [ true, true, true, true, true ]
+after applying Chabauty with prime 47
+W has 0 elements
+succeeded in proving that the only K-rational points are [ (1 : 0 : 0), (4*r - 4
+: -176*r^2 + 288*r - 96 : 1), (4*r^2 - 4*r + 4 : 1040*r^2 - 1664*r + 416 : 1), 
+(4*r - 4 : 176*r^2 - 288*r + 96 : 1), (4*r^2 - 4*r + 4 : -1040*r^2 + 1664*r - 
+    416 : 1) ]
+Time: 1007.360
+
+Total time: 1007.409 seconds, Total memory usage: 125.66MB

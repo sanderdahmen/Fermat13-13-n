@@ -1,0 +1,34 @@
+Magma V2.30-1     Mon Nov 23 2026 17:34:59 on Sanders-MacBook-Pro-2 [Seed = 2616499179]
+Type <Ctrl>-D to quit.
+
+Loading file "HECurves_ExtraUnit.m"
+--------------------------------------
+p = 5
+#C_{p,e}(K) >= 1
+Computing 2-Selmer group S_2 of Jacobian J of C_{p,e}
+
+WARNING
+Class group unconditional proof is expensive.
+Hint: to obtain class group proven under GRH, input
+> SetClassGroupBounds("GRH");
+before starting the current calculation.
+
+Time: 1150.360
+#S_2 = 2
+#J[2] = 1
+--------------------------------------
+p = 7
+#C_{p,e}(K) >= 1
+Computing 2-Selmer group S_2 of Jacobian J of C_{p,e}, assuming GRH
+Time: 5.690
+#S_2 = 4
+#J[2] = 1
+--------------------------------------
+p = 11
+#C_{p,e}(K) >= 1
+Computing 2-Selmer group S_2 of Jacobian J of C_{p,e}, assuming GRH
+Time: 51.100
+#S_2 = 2
+#J[2] = 1
+
+Total time: 1207.279 seconds, Total memory usage: 252.97MB

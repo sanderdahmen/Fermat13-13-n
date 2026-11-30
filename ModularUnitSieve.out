@@ -1,0 +1,328 @@
+Magma V2.30-1     Mon Nov 23 2026 15:58:52 on Sanders-MacBook-Pro-2 [Seed = 2413867117]
+Type <Ctrl>-D to quit.
+
+Loading file "ModularUnitSieve.m"
+Working with (p, q) = [ 5, 19 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 19
+We compute all the mod 19 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 19 giving rise to the extraneous unit are:
+[ <1, 18>, <2, 17>, <3, 16>, <4, 15>, <5, 14>, <6, 13>, <7, 12>, <8, 11>, <9, 
+10> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <0> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<1>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<3>
+Eliminated extraneous unit for p = 5 : true
+--------------------------------------
+Working with (p, q) = [ 7, 11 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 11
+We compute all the mod 11 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 11 giving rise to the extraneous unit are:
+[ <1, 2>, <1, 6>, <1, 10>, <2, 4>, <2, 9>, <3, 6>, <3, 7>, <3, 8>, <4, 7>, <4, 
+8>, <5, 6>, <5, 8>, <5, 10>, <7, 9>, <9, 10> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <6> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<1>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<3>
+Eliminated extraneous unit for p = 7 : true
+--------------------------------------
+Working with (p, q) = [ 7, 19 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 19
+We compute all the mod 19 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 19 giving rise to the extraneous unit are:
+[ <1, 18>, <2, 17>, <3, 16>, <4, 15>, <5, 14>, <6, 13>, <7, 12>, <8, 11>, <9, 
+10> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <4> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<5>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<3>
+Eliminated extraneous unit for p = 7 : true
+--------------------------------------
+Working with (p, q) = [ 11, 23 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 23
+We compute all the mod 23 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 23 giving rise to the extraneous unit are:
+[ <7, 16> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <8, 2> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<5, 2>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<4, 10>
+Eliminated extraneous unit for p = 11 : true
+--------------------------------------
+Working with (p, q) = [ 17, 103 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 103
+We compute all the mod 103 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 103 giving rise to the extraneous unit are:
+[ <10, 93>, <45, 58>, <48, 55> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <16, 13> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<9, 13>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<8, 5>
+Eliminated extraneous unit for p = 17 : true
+--------------------------------------
+Working with (p, q) = [ 19, 7 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 7
+We compute all the mod 7 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 7 giving rise to the extraneous unit are:
+[ <1, 6>, <2, 5>, <3, 4> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <8> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<14>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<18>
+Eliminated extraneous unit for p = 19 : true
+--------------------------------------
+Working with (p, q) = [ 23, 139 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 139
+We compute all the mod 139 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 139 giving rise to the extraneous unit are:
+[ <31, 108>, <51, 88>, <57, 82> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <18, 5> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<1, 6>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<9, 19>
+Eliminated extraneous unit for p = 23 : true
+--------------------------------------
+Working with (p, q) = [ 29, 233 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 233
+We compute all the mod 233 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 233 giving rise to the extraneous unit are:
+[ <25, 208>, <67, 166>, <95, 138>, <105, 128> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <7, 11> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<6, 7>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<6, 10>
+Eliminated extraneous unit for p = 29 : true
+--------------------------------------
+Working with (p, q) = [ 31, 37 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 37
+We compute all the mod 37 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 37 giving rise to the extraneous unit are:
+[ <1, 36>, <2, 35>, <3, 34>, <4, 33>, <5, 32>, <6, 31>, <7, 30>, <8, 29>, <9, 
+28>, <10, 27>, <11, 26>, <12, 25>, <13, 24>, <14, 23>, <15, 22>, <16, 21>, <17, 
+20>, <18, 19> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <9> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<16>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<24>
+Eliminated extraneous unit for p = 31 : true
+--------------------------------------
+Working with (p, q) = [ 37, 11 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 11
+We compute all the mod 11 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 11 giving rise to the extraneous unit are:
+[ <1, 10>, <2, 9>, <3, 8>, <4, 7>, <5, 6> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <22> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<15>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<3>
+Eliminated extraneous unit for p = 37 : true
+--------------------------------------
+Working with (p, q) = [ 41, 163 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 163
+We compute all the mod 163 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 163 giving rise to the extraneous unit are:
+[ <1, 162>, <2, 161>, <3, 160>, <4, 159>, <5, 158>, <6, 157>, <7, 156>, <8, 
+155>, <9, 154>, <10, 153>, <11, 152>, <12, 151>, <13, 150>, <14, 149>, <15, 
+148>, <16, 147>, <17, 146>, <18, 145>, <19, 144>, <20, 143>, <21, 142>, <22, 
+141>, <23, 140>, <24, 139>, <25, 138>, <26, 137>, <27, 136>, <28, 135>, <29, 
+134>, <30, 133>, <31, 132>, <32, 131>, <33, 130>, <34, 129>, <35, 128>, <36, 
+127>, <37, 126>, <38, 125>, <39, 124>, <40, 123>, <41, 122>, <42, 121>, <43, 
+120>, <44, 119>, <45, 118>, <46, 117>, <47, 116>, <48, 115>, <49, 114>, <50, 
+113>, <51, 112>, <52, 111>, <53, 110>, <54, 109>, <55, 108>, <56, 107>, <57, 
+106>, <58, 105>, <59, 104>, <60, 103>, <61, 102>, <62, 101>, <63, 100>, <64, 
+99>, <65, 98>, <66, 97>, <67, 96>, <68, 95>, <69, 94>, <70, 93>, <71, 92>, <72, 
+91>, <73, 90>, <74, 89>, <75, 88>, <76, 87>, <77, 86>, <78, 85>, <79, 84>, <80, 
+83>, <81, 82> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <30> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<5>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<24>
+Eliminated extraneous unit for p = 41 : true
+--------------------------------------
+Working with (p, q) = [ 43, 7 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 7
+We compute all the mod 7 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 7 giving rise to the extraneous unit are:
+[ <1, 6>, <2, 5>, <3, 4> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <32> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<38>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<42>
+Eliminated extraneous unit for p = 43 : true
+--------------------------------------
+Working with (p, q) = [ 47, 281 ]
+We will elimintate the extraneous unit using information coming from a Frey 
+curve over Q(sqrt{13}); with modular information at q = 281
+We compute all the mod 281 pairs giving rise to the extraneous unit.
+The pairs (a,b) modulo 281 giving rise to the extraneous unit are:
+[ <1, 280>, <2, 279>, <3, 278>, <4, 277>, <5, 276>, <6, 275>, <7, 274>, <8, 
+273>, <9, 272>, <10, 271>, <11, 270>, <12, 269>, <13, 268>, <14, 267>, <15, 
+266>, <16, 265>, <17, 264>, <18, 263>, <19, 262>, <20, 261>, <21, 260>, <22, 
+259>, <23, 258>, <24, 257>, <25, 256>, <26, 255>, <27, 254>, <28, 253>, <29, 
+252>, <30, 251>, <31, 250>, <32, 249>, <33, 248>, <34, 247>, <35, 246>, <36, 
+245>, <37, 244>, <38, 243>, <39, 242>, <40, 241>, <41, 240>, <42, 239>, <43, 
+238>, <44, 237>, <45, 236>, <46, 235>, <47, 234>, <48, 233>, <49, 232>, <50, 
+231>, <51, 230>, <52, 229>, <53, 228>, <54, 227>, <55, 226>, <56, 225>, <57, 
+224>, <58, 223>, <59, 222>, <60, 221>, <61, 220>, <62, 219>, <63, 218>, <64, 
+217>, <65, 216>, <66, 215>, <67, 214>, <68, 213>, <69, 212>, <70, 211>, <71, 
+210>, <72, 209>, <73, 208>, <74, 207>, <75, 206>, <76, 205>, <77, 204>, <78, 
+203>, <79, 202>, <80, 201>, <81, 200>, <82, 199>, <83, 198>, <84, 197>, <85, 
+196>, <86, 195>, <87, 194>, <88, 193>, <89, 192>, <90, 191>, <91, 190>, <92, 
+189>, <93, 188>, <94, 187>, <95, 186>, <96, 185>, <97, 184>, <98, 183>, <99, 
+182>, <100, 181>, <101, 180>, <102, 179>, <103, 178>, <104, 177>, <105, 176>, 
+<106, 175>, <107, 174>, <108, 173>, <109, 172>, <110, 171>, <111, 170>, <112, 
+169>, <113, 168>, <114, 167>, <115, 166>, <116, 165>, <117, 164>, <118, 163>, 
+<119, 162>, <120, 161>, <121, 160>, <122, 159>, <123, 158>, <124, 157>, <125, 
+156>, <126, 155>, <127, 154>, <128, 153>, <129, 152>, <130, 151>, <131, 150>, 
+<132, 149>, <133, 148>, <134, 147>, <135, 146>, <136, 145>, <137, 144>, <138, 
+143>, <139, 142>, <140, 141> ]
+
+We check that the traces of the Frey curve evaluated at the pairs that give rise
+to the extraneous unit are not congruent mod p to the traces of the Frey curves 
+associated with the trivial solution (1,0,1) or with the pseudo solution 
+(1,1,*).
+Traces of Frobenius modulo p at primes in Q(sqrt{13}) above q of the Frey curve 
+evaluated at the pairs giving the extraneous unit:
+{ <20> }
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,0,1):
+<43>
+Traces of Frobenius modulo p at primes above q of the Frey curve evaluated at 
+(1,1,*):
+<9>
+Eliminated extraneous unit for p = 47 : true
+--------------------------------------
+
+Total time: 159.099 seconds, Total memory usage: 32.09MB

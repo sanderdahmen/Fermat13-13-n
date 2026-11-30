@@ -1,0 +1,72 @@
+Magma V2.30-1     Mon Nov 23 2026 15:37:29 on Sanders-MacBook-Pro-2 [Seed = 1480031423]
+Type <Ctrl>-D to quit.
+
+Loading file "CurveF_elimination.m"
+Computing newforms of level Q2*Q13. Space of dimension 8
+Time: 0.690
+There are 4 newforms to eliminate.
+The degrees of the coefficient fields of the forms are 
+[ 1, 1, 3, 3 ]
+
+Performing standard elimination for 4 form(s) with set of auxiliary primes [ 5, 
+7, 11 ]
+
+Checking form no. 1
+
+Dealing with q = 5
+This form can be eliminated for large enough p !
+Prime exponent(s) remaining to eliminate = { 5, 7 }
+Dealing with q = 7
+Prime exponent(s) remaining to eliminate = { 7 }
+Dealing with q = 11
+Prime exponent(s) remaining to eliminate = { 7 }
+Form no. 1
+with coefficient field: Rational Field
+is not eliminated for prime(s): { 7 }
+--------------------------------------
+
+Checking form no. 2
+
+Dealing with q = 5
+This form can be eliminated for large enough p !
+Prime exponent(s) remaining to eliminate = { 5 }
+Dealing with q = 7
+Form no. 2 is eliminated
+--------------------------------------
+
+Checking form no. 3
+
+Dealing with q = 5
+This form can be eliminated for large enough p !
+Prime exponent(s) remaining to eliminate = { 5, 7, 251 }
+Dealing with q = 7
+Prime exponent(s) remaining to eliminate = { 5, 7 }
+Dealing with q = 11
+Prime exponent(s) remaining to eliminate = { 7 }
+Form no. 3
+with coefficient field: Number Field with defining polynomial t^3 - 4*t^2 - 11*t
+    + 43 over the Rational Field
+is not eliminated for prime(s): { 7 }
+--------------------------------------
+
+Checking form no. 4
+
+Dealing with q = 5
+This form can be eliminated for large enough p !
+Prime exponent(s) remaining to eliminate = { 5, 73, 79 }
+Dealing with q = 7
+Prime exponent(s) remaining to eliminate = { 5 }
+Dealing with q = 11
+Form no. 4 is eliminated
+--------------------------------------
+
+
+There are only two isogeny classes of elliptic curves corresponding to forms 
+i=1,2
+The Elliptic Curve defined by y^2 + x*y + y = x^3 - x^2 - 3*x + 3 over K
+corresponds to the newform i = 1 via modularity; this is checked by comparing 
+trace of Frobenius at 3.
+This curve has a 7-torsion point, so its mod 7 representation is reducible, 
+hence it cannot be congruent to the Frey curve after level lowering.
+
+Total time: 13.460 seconds, Total memory usage: 216.75MB
