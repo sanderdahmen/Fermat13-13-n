@@ -20,3 +20,5 @@ Below we describe supplementary electronic resources accompanying the paper *On 
 **Section 6**:
 - `HECurves_cEqZero` (for the curves $D_p$)
 - `HECurves_ExtraUnit` (for the curves $C_{p,e}$)
+
+All computations were performed using Magma V2.30-1 on a machine with a 2.4 GHz 8-Core Intel Core i9 processor. At the bottom of each `.out` file, the total time and total memory usage are given.
